@@ -39,6 +39,10 @@
   text-decoration: underline;
 }
 
+.highlight {
+  color: #0070f3;
+}
+
 .title {
   margin: 0;
   line-height: 1.15;
